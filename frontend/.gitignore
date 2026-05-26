@@ -29,3 +29,5 @@ dist-ssr
 
 # Mengabaikan file cache dari linter
 .eslintcache
+
+.application.properties
